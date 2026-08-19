@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza House | Las Mejores Pizzas</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container header-container">
+
+        <div class="logo">
+            <h1>Pizza House</h1>
+            <span>Las Mejores Pizzas 🍕</span>
+        </div>
+
+        <nav class="nav">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Nosotros</a></li>
+                <li><a href="#habilidades">Pizzas</a></li>
+                <li><a href="#proyectos">Menú</a></li>
+                <li><a href="#carrito">Carrito 🛒</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+<section id="inicio" class="hero">
+    <div class="container hero-container">
+
+        <div class="hero-content">
+
+            <h2>
+                Bienvenido a
+                <span class="highlight">Pizza House</span>
+            </h2>
+
+            <p class="hero-text">
+                Disfruta de nuestras deliciosas pizzas preparadas con ingredientes frescos y mucho queso.
+            </p>
+
+            <p class="hero-subtitle">
+                El mejor sabor para compartir con tu familia y amigos.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#proyectos" class="btn btn-primary">Ver Menú</a>
+                <a href="#carrito" class="btn btn-secondary">Ver Carrito 🛒</a>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700"
+                alt="Pizza de Pizza House">
+        </div>
+
+    </div>
+</section>
+
+
+<section id="sobre-mi" class="sobre-mi">
+
+    <div class="container">
+
+        <h2 class="section-title">¿Quiénes Somos?</h2>
+
+        <div class="sobre-mi-grid">
+
+            <div class="sobre-mi-card">
+                <div class="icon">🍕</div>
+                <h3>Nuestra Historia</h3>
+
+                <p>
+                    Pizza House nació con el propósito de ofrecer pizzas artesanales
+                    elaboradas con ingredientes de la mejor calidad.
+                </p>
+            </div>
+
+
+            <div class="sobre-mi-card">
+                <div class="icon">⭐</div>
+                <h3>Misión</h3>
+
+                <p>
+                    Brindar pizzas deliciosas con excelente servicio y satisfacción
+                    para todos nuestros clientes.
+                </p>
+            </div>
+
+
+            <div class="sobre-mi-card">
+                <div class="icon">🚀</div>
+                <h3>Visión</h3>
+
+                <p>
+                    Ser la pizzería favorita de nuestra comunidad gracias a nuestro
+                    sabor y atención.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="habilidades" class="habilidades">
+
+    <div class="container">
+
+        <h2 class="section-title">Nuestras Pizzas</h2>
+
+        <div class="habilidades-grid">
+
+            <div class="habilidad-card">
+                <div class="habilidad-icon">🧀</div>
+
+                <div>
+                    <h3>Pizza de Queso</h3>
+                    <p>Queso mozzarella y salsa de tomate.</p>
+                    <span class="porcentaje">$8.00</span>
+                </div>
+            </div>
+
+
+            <div class="habilidad-card">
+                <div class="habilidad-icon">🍕</div>
+
+                <div>
+                    <h3>Pepperoni</h3>
+                    <p>Pepperoni, queso y salsa especial.</p>
+                    <span class="porcentaje">$10.00</span>
+                </div>
+            </div>
+
+
+            <div class="habilidad-card">
+                <div class="habilidad-icon">🥩</div>
+
+                <div>
+                    <h3>Carnes</h3>
+                    <p>Jamón, salami, carne y queso.</p>
+                    <span class="porcentaje">$12.00</span>
+                </div>
+            </div>
+
+
+            <div class="habilidad-card">
+                <div class="habilidad-icon">🥤</div>
+
+                <div>
+                    <h3>Bebidas</h3>
+                    <p>Gaseosas y jugos.</p>
+                    <span class="porcentaje">Desde $1.00</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="proyectos" class="proyectos">
+
+    <div class="container">
+
+        <h2 class="section-title">Nuestro Menú</h2>
+
+        <div class="proyectos-grid">
+
+
+            <!-- PIZZA DE QUESO -->
+
+            <div class="proyecto-card">
+
+                <div class="proyecto-imagen">
+                    🧀
+                </div>
+
+                <h3>Pizza de Queso</h3>
+
+                <p>
+                    Deliciosa pizza con abundante queso mozzarella y salsa de tomate.
+                </p>
+
+                <div class="proyecto-tags">
+                    <span class="tag">$8.00</span>
+                    <span class="tag">Favorita</span>
+                </div>
+
+                <div class="producto-accion">
+
+                    <label for="cantidad-queso">
+                        Cantidad:
+                    </label>
+
+                    <input
+                        id="cantidad-queso"
+                        type="number"
+                        min="1"
+                        value="1">
+
+                    <button
+                        class="btn btn-primary btn-carrito"
+                        onclick="agregarCarrito(
+                            'Pizza de Queso',
+                            8,
+                            document.getElementById('cantidad-queso').value
+                        )">
+
+                        Agregar al carrito
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- PEPPERONI -->
+
+            <div class="proyecto-card">
+
+                <div class="proyecto-imagen">
+                    🍕
+                </div>
+
+                <h3>Pizza Pepperoni</h3>
+
+                <p>
+                    Preparada con pepperoni, queso mozzarella y salsa especial.
+                </p>
+
+                <div class="proyecto-tags">
+                    <span class="tag">$10.00</span>
+                    <span class="tag">Más vendida</span>
+                </div>
+
+                <div class="producto-accion">
+
+                    <label for="cantidad-pepperoni">
+                        Cantidad:
+                    </label>
+
+                    <input
+                        id="cantidad-pepperoni"
+                        type="number"
+                        min="1"
+                        value="1">
+
+                    <button
+                        class="btn btn-primary btn-carrito"
+                        onclick="agregarCarrito(
+                            'Pizza Pepperoni',
+                            10,
+                            document.getElementById('cantidad-pepperoni').value
+                        )">
+
+                        Agregar al carrito
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- PIZZA SUPREMA -->
+
+            <div class="proyecto-card">
+
+                <div class="proyecto-imagen">
+                    🥩
+                </div>
+
+                <h3>Pizza Suprema</h3>
+
+                <p>
+                    Carne, jamón, pepperoni, vegetales y mucho queso.
+                </p>
+
+                <div class="proyecto-tags">
+                    <span class="tag">$12.00</span>
+                    <span class="tag">Especial</span>
+                </div>
+
+                <div class="producto-accion">
+
+                    <label for="cantidad-suprema">
+                        Cantidad:
+                    </label>
+
+                    <input
+                        id="cantidad-suprema"
+                        type="number"
+                        min="1"
+                        value="1">
+
+                    <button
+                        class="btn btn-primary btn-carrito"
+                        onclick="agregarCarrito(
+                            'Pizza Suprema',
+                            12,
+                            document.getElementById('cantidad-suprema').value
+                        )">
+
+                        Agregar al carrito
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BEBIDA -->
+
+            <div class="proyecto-card">
+
+                <div class="proyecto-imagen">
+                    🥤
+                </div>
+
+                <h3>Bebida</h3>
+
+                <p>
+                    Gaseosa o jugo para acompañar tu pizza favorita.
+                </p>
+
+                <div class="proyecto-tags">
+                    <span class="tag">$1.00</span>
+                    <span class="tag">Refrescante</span>
+                </div>
+
+                <div class="producto-accion">
+
+                    <label for="cantidad-bebida">
+                        Cantidad:
+                    </label>
+
+                    <input
+                        id="cantidad-bebida"
+                        type="number"
+                        min="1"
+                        value="1">
+
+                    <button
+                        class="btn btn-primary btn-carrito"
+                        onclick="agregarCarrito(
+                            'Bebida',
+                            1,
+                            document.getElementById('cantidad-bebida').value
+                        )">
+
+                        Agregar al carrito
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CARRITO -->
+
+<section id="carrito" class="carrito-section">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Tu Carrito 🛒
+        </h2>
+
+        <div class="carrito-box">
+
+            <div id="carrito" class="carrito-lista">
+                <p>No hay productos agregados.</p>
+            </div>
+
+            <div class="carrito-resumen">
+
+                <h3 id="total">
+                    Total: $0.00
+                </h3>
+
+                <button
+                    class="btn btn-secondary"
+                    onclick="vaciarCarrito()">
+
+                    Vaciar carrito
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACTO -->
+
+<section id="contacto" class="contacto">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Contacto y Pedido
+        </h2>
+
+        <div class="contacto-grid">
+
+
+            <div class="contacto-info">
+
+                <h3>
+                    ¡Haz tu pedido!
+                </h3>
+
+                <p>
+                    Completa tus datos y envía tu pedido directamente por WhatsApp.
+                </p>
+
+
+                <div class="contacto-item">
+
+                    <span class="contacto-icon">
+                        📱
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            WhatsApp / Teléfono
+                        </strong>
+
+                        <a
+                            class="telefono"
+                            href="tel:+50370260849">
+
+                            +503 7026-0849
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contacto-item">
+
+                    <span class="contacto-icon">
+                        💬
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            WhatsApp
+                        </strong>
+
+                        <a
+                            class="telefono"
+                            href="https://wa.me/50370260849"
+                            target="_blank">
+
+                            Escribir por WhatsApp
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contacto-item">
+
+                    <span class="contacto-icon">
+                        📍
+                    </span>
+
+                    <span>
+                        San Salvador, El Salvador
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <form
+                class="contacto-form"
+                id="formulario-pedido"
+                onsubmit="event.preventDefault(); enviarPedido();">
+
+                <div class="form-group">
+
+                    <label for="nombre">
+                        Nombre completo
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        placeholder="Escribe tu nombre"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="telefono">
+                        Número de teléfono
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="telefono"
+                        placeholder="Ejemplo: 7000-0000"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="direccion">
+                        Dirección de entrega
+                    </label>
+
+                    <input
+                        type="text"
+                        id="direccion"
+                        placeholder="Escribe tu dirección"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="observacion">
+                        Observaciones
+                    </label>
+
+                    <textarea
+                        id="observacion"
+                        rows="4"
+                        placeholder="Ejemplo: sin cebolla, indicaciones, etc.">
+                    </textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="btn btn-primary">
+
+                    Enviar Pedido por WhatsApp 📲
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<footer class="footer">
+
+    <div class="container">
+
+        <p>
+            &copy; 2026 Pizza House - Todos los derechos reservados.
+        </p>
+
+        <p>
+            📞 +503 7026-0849 | Hecho con mucho 🍕❤️
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
